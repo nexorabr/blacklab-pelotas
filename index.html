@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><title>Black Lab Coffee | Cafeteria em Pelotas</title>
+<meta name="description" content="Black Lab Coffee, cafeteria no Shopping, Av. Ferreira Viana 1526, Pelotas. Peça pelo WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anybody:ital,wght@1,800;1,900&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="kit.css">
+<style>
+:root{--noite:#140d09;--noz:#4a2614;--noz2:#6b3a1f;--neon:#e6f0ff;--verm:#e0242e;--creme:#f4ece0;--tinta:#1c120c;--m:20px}
+*{box-sizing:border-box;margin:0}
+html,body{overflow-x:clip}
+body{font-family:'Space Grotesk',sans-serif;background:var(--creme);color:var(--tinta);line-height:1.5;font-size:17px}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+.rip{background-color:var(--noite);background-image:repeating-linear-gradient(90deg,rgba(255,255,255,.045) 0 3px,transparent 3px 14px)}
+.disp{font-family:'Anybody',sans-serif;font-style:italic;font-weight:900;line-height:1;letter-spacing:-.01em}
+nav{position:sticky;top:0;z-index:20;display:flex;justify-content:space-between;align-items:center;padding:12px var(--m);background:var(--noite);color:var(--neon);border-bottom:2px solid var(--verm)}
+nav b{font-size:22px;text-shadow:0 0 14px rgba(150,190,255,.6)}
+.bt{display:inline-block;background:var(--verm);color:#fff;font-weight:700;padding:13px 22px;border-radius:4px;text-decoration:none;text-align:center}
+nav .bt{padding:9px 16px;font-size:15px}
+.hero{color:var(--creme);display:grid;grid-template-columns:minmax(0,1fr)}
+.hero .ph{aspect-ratio:4/5;overflow:hidden}
+.hero .ph img{width:100%;height:100%;object-fit:cover}
+.hero .tx{padding:34px var(--m) 44px}
+.hero h1{font-size:clamp(44px,13vw,92px);color:var(--neon);text-shadow:0 0 22px rgba(150,190,255,.45)}
+.hero h1 em{color:var(--verm);font-style:inherit;text-shadow:none}
+.hero p{margin:18px 0 26px;font-size:19px;max-width:34ch;opacity:.92}
+.faixa{background:var(--verm);color:#fff;padding:16px var(--m);display:flex;flex-wrap:wrap;gap:6px 22px;justify-content:center;font-weight:700;text-align:center}
+section{padding:56px var(--m)}
+h2{font-size:clamp(34px,9vw,60px);margin-bottom:12px}
+.sub{max-width:46ch;margin-bottom:30px;opacity:.85}
+.cards{display:grid;grid-template-columns:minmax(0,1fr);gap:28px}
+.card{background:#fff;border-radius:6px;box-shadow:8px 8px 0 var(--noz);overflow:hidden;min-width:0}
+.card .pic{aspect-ratio:4/5}
+.card .pic img{width:100%;height:100%;object-fit:cover}
+.ct{padding:20px 20px 24px}
+.num{font-family:'Anybody';font-style:italic;font-weight:900;color:var(--verm);font-size:15px}
+.ct h3{font-size:25px;line-height:1.15;margin:4px 0 8px}
+.ct p{margin-bottom:18px}
+.peca{display:block;background:var(--noite);color:var(--neon);font-weight:700;padding:14px;border-radius:4px;text-align:center;text-decoration:none}
+.casa{color:var(--creme)}
+.casa h2{color:var(--neon)}
+.casa .fotos{display:grid;gap:14px;grid-template-columns:minmax(0,1fr);margin:26px 0}
+.casa .fotos .pic{aspect-ratio:4/3}.casa .fotos img{width:100%;height:100%;object-fit:cover}
+.frase{font-family:'Anybody';font-style:italic;font-weight:800;font-size:clamp(28px,7.5vw,48px);line-height:1.12;color:var(--neon);max-width:20ch;margin-top:30px}
+.gal{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.gal img{width:100%;aspect-ratio:1/1.15;object-fit:cover;border-radius:4px}
+.gal img:nth-child(1),.gal img:nth-child(6){grid-column:span 2;aspect-ratio:16/10}
+.dep{background:var(--noz);color:var(--creme)}
+.dep blockquote{border-left:4px solid var(--verm);padding:6px 0 6px 18px;margin-bottom:26px;font-size:20px}
+.dep cite{display:block;font-style:normal;font-size:15px;margin-top:10px;opacity:.8}
+.ped{background:#fff}
+form{max-width:640px;border:2px solid var(--noite);border-radius:6px;padding:22px;background:var(--creme)}
+fieldset{border:0;padding:0;display:grid;gap:10px;margin-bottom:18px;min-width:0}
+legend{font-weight:700;font-size:20px;margin-bottom:10px}
+fieldset label{display:block;padding:14px 16px;border:2px solid var(--noite);border-radius:4px;background:#fff;cursor:pointer}
+fieldset label input{margin-right:10px;accent-color:var(--verm)}
+label:has(input[type=checkbox]:checked){background:var(--noite);color:var(--neon)}
+label:has(:focus-visible){outline:3px solid var(--verm);outline-offset:2px}
+form>label{display:block;font-weight:700;margin-bottom:6px}
+input[type=text]{width:100%;padding:13px;border:2px solid var(--noite);border-radius:4px;font:inherit;margin-bottom:16px}
+[data-msg]{background:#fff;border-left:4px solid var(--verm);padding:12px 14px;margin-bottom:16px;font-size:16px}
+form .bt{display:block}
+details{border-top:2px solid var(--noite);padding:18px 0}details:last-of-type{border-bottom:2px solid var(--noite)}
+summary{font-weight:700;font-size:19px;cursor:pointer}details p{margin-top:10px;max-width:56ch}
+.hor{background:var(--noite);color:var(--creme)}
+.hor h2{color:var(--neon)}
+.hor ul{list-style:none;padding:0;margin:20px 0 28px;max-width:420px}
+.hor li{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px solid rgba(255,255,255,.18)}
+.hor .end{font-size:19px;margin-bottom:24px}
+footer{background:var(--noite);color:var(--creme);padding:8px var(--m) 110px;font-size:14px;opacity:.9;border-top:1px solid rgba(255,255,255,.15)}
+.fixo{position:fixed;left:var(--m);right:var(--m);bottom:16px;z-index:30;transform:translateY(180%);transition:transform .3s;box-shadow:0 6px 20px rgba(0,0,0,.35)}
+.fixo.on{transform:none}
+@media(min-width:900px){
+.hero{grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);min-height:640px}
+.hero .tx{padding:70px 60px;align-self:center}.hero .ph{order:2;aspect-ratio:auto}
+section{padding:90px max(60px,calc((100vw - 1200px)/2))}
+.cards{grid-template-columns:repeat(6,minmax(0,1fr))}.card{grid-column:span 2}.card:nth-child(4){grid-column:2/span 2}.card:nth-child(5){grid-column:4/span 2}
+.casa .fotos{grid-template-columns:2fr 1fr 1fr}
+.gal{grid-template-columns:repeat(3,minmax(0,1fr))}.gal img:nth-child(1),.gal img:nth-child(6){grid-column:span 1;aspect-ratio:1/1.15}
+.fixo{display:none}
+nav{padding:12px 60px}
+}
+</style></head><body>
+<nav><b class="disp">Black Lab Coffee</b><a data-btn data-botao-topo class="bt" href="https://wa.me/5553981064059?text=Oi%2C%20Black%20Lab%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir</a></nav>
+<header class="hero rip">
+<div class="ph"><img src="img/espresso.jpg" alt="Espresso na xícara branca ao lado do copo Black Lab Coffee" fetchpriority="high"></div>
+<div class="tx"><h1 class="disp" data-abre="0">Café de verdade<br>no <em>balcão</em></h1>
+<p data-abre="1">Espresso, chocolate gelado com chantilly, torta e café coado. Peça pelo WhatsApp e retire no Shopping, em Pelotas.</p>
+<div data-cta-topo data-abre="2"><a data-btn class="bt" href="https://wa.me/5553981064059?text=Oi%2C%20Black%20Lab%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir no WhatsApp</a></div></div>
+</header>
+<div class="faixa"><span>Nota 4,7 no Google</span><span>172 avaliações</span><span>Aberto todo dia até as 22h</span></div>
+<section id="vitrine"><h2 class="disp">Do balcão</h2><p class="sub">Cinco coisas pra pedir agora. Toque no item e a mensagem já sai pronta no WhatsApp.</p>
+<div class="cards">
+<article class="card" data-entra="foto"><div class="pic"><img src="img/xicara-perto.jpg" alt="Espresso" loading="lazy"></div><div class="ct"><span class="num">01</span><h3>Espresso</h3><p>Espresso na xícara branca, com a crema por cima. O copo kraft com a marca ao lado é pra levar.</p><a data-btn class="peca" href="https://wa.me/5553981064059?text=Oi%2C%20Black%20Lab%21%20Vim%20pelo%20site%20e%20quero%20um%20espresso.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article>
+<article class="card" data-entra="foto"><div class="pic"><img src="img/choc-gelado.jpg" alt="Chocolate gelado com chantilly" loading="lazy"></div><div class="ct"><span class="num">02</span><h3>Chocolate gelado com chantilly</h3><p>Taça alta de chocolate gelado, chantilly e raspas de chocolate por cima.</p><a data-btn class="peca" href="https://wa.me/5553981064059?text=Oi%2C%20Black%20Lab%21%20Vim%20pelo%20site%20e%20quero%20um%20chocolate%20gelado%20com%20chantilly.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article>
+<article class="card" data-entra="foto"><div class="pic"><img src="img/torta.jpg" alt="Torta" loading="lazy"></div><div class="ct"><span class="num">03</span><h3>Torta</h3><p>Fatia de torta com cacau em pó por cima, servida no prato branco.</p><a data-btn class="peca" href="https://wa.me/5553981064059?text=Oi%2C%20Black%20Lab%21%20Vim%20pelo%20site%20e%20quero%20uma%20fatia%20de%20torta.%20Quais%20as%20op%C3%A7%C3%B5es%20e%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article>
+<article class="card" data-entra="foto"><div class="pic"><img src="img/cafe-coado.jpg" alt="Café coado" loading="lazy"></div><div class="ct"><span class="num">04</span><h3>Café coado</h3><p>Café preto na xícara branca, no pires, para tomar sem pressa.</p><a data-btn class="peca" href="https://wa.me/5553981064059?text=Oi%2C%20Black%20Lab%21%20Vim%20pelo%20site%20e%20quero%20um%20caf%C3%A9%20coado.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article>
+<article class="card" data-entra="foto"><div class="pic"><img src="img/tacas.jpg" alt="Taças com chantilly" loading="lazy"></div><div class="ct"><span class="num">05</span><h3>Taças com chantilly</h3><p>Duas taças de vidro com chantilly e cacau por cima, para dividir a mesa.</p><a data-btn class="peca" href="https://wa.me/5553981064059?text=Oi%2C%20Black%20Lab%21%20Vim%20pelo%20site%20e%20quero%20as%20ta%C3%A7as%20com%20chantilly.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article>
+</div></section>
+<section class="casa rip"><h2 class="disp">A casa</h2><p class="sub">Balcão de madeira escura, luz quente e o letreiro aceso: Black Lab Coffee, no Shopping de Pelotas.</p>
+<div class="fotos"><div data-entra="foto"><div class="pic"><img src="img/loja.jpg" alt="Fachada da Black Lab Coffee no Shopping" loading="lazy"></div></div><div data-entra="foto"><div class="pic"><img src="img/letreiro.jpg" alt="Letreiro iluminado da Black Lab Coffee" loading="lazy"></div></div><div data-entra="foto"><div class="pic"><img src="img/balcao.jpg" alt="Balcão e vitrine de doces" loading="lazy"></div></div></div>
+<p class="frase" data-palavras>Entrou pelo cheiro, ficou pelo café.</p></section>
+<section><h2 class="disp">De perto</h2><p class="sub">Alguns detalhes do que sai do balcão.</p>
+<div class="gal"><img src="img/cafe-bandeja.jpg" alt="Pires e guardanapo na bandeja" loading="lazy"><img src="img/copo-kraft.jpg" alt="Copo kraft Black Lab Coffee" loading="lazy"><img src="img/choc-topo.jpg" alt="Chantilly e raspas de chocolate" loading="lazy"><img src="img/torta-perto.jpg" alt="Fatia de torta de perto" loading="lazy"><img src="img/cafe-perto.jpg" alt="Café preto de perto" loading="lazy"><img src="img/torta.jpg" alt="Torta e taças na bandeja" loading="lazy"></div></section>
+<section class="dep"><h2 class="disp">Quem deu 5 estrelas</h2><p class="sub">Avaliações reais de clientes no Google.</p>
+<blockquote>Ambiente acolhedor, limpo e organizado. Além de que os pedidos são entregues rapidamente.<cite>Vitória B., no Google</cite></blockquote>
+<blockquote>Ótimo atendimento e café maravilhoso.<cite>Paula P., no Google</cite></blockquote>
+<blockquote>Espaço incrível, café delicioso e salgados super frescos! O atendimento foi atencioso e o ambiente é muito agradável. Com certeza voltarei mais vezes!<cite>Eduardo O., no Google</cite></blockquote></section>
+<section class="ped"><h2 class="disp">Monte o pedido</h2><p class="sub">Marque o que quer, escreva um detalhe se precisar e envie. A conversa abre no WhatsApp já escrita.</p>
+<form data-pedido="5553981064059" data-oi="Oi, Black Lab! Vim pelo site e quero" data-verbo="pedir" data-vazio="fazer um pedido" data-fim="Qual o valor?">
+<fieldset><legend>O que vai hoje?</legend>
+<label><input type="checkbox" value="espresso" checked>Espresso</label>
+<label><input type="checkbox" value="chocolate gelado com chantilly">Chocolate gelado com chantilly</label>
+<label><input type="checkbox" value="torta">Torta</label>
+<label><input type="checkbox" value="café coado">Café coado</label>
+<label><input type="checkbox" value="taças com chantilly">Taças com chantilly</label></fieldset>
+<label for="det">Algum detalhe? (opcional)</label><input id="det" type="text" maxlength="160" placeholder="Para quando, quantas pessoas">
+<p data-msg aria-live="polite">Oi, Black Lab! Vim pelo site e quero fazer um pedido.</p>
+<a data-btn data-envia class="bt" href="https://wa.me/5553981064059" target="_blank" rel="noopener">Enviar no WhatsApp</a></form></section>
+<section><h2 class="disp">Dúvidas</h2><p class="sub">O básico, antes de chamar.</p>
+<details><summary>Como faço o pedido?</summary><p>Escolha acima, toque em pedir e a mensagem abre pronta no WhatsApp da Black Lab Coffee.</p></details>
+<details><summary>Quanto custa?</summary><p>Os valores a gente passa na conversa, pelo WhatsApp.</p></details>
+<details><summary>Tem entrega?</summary><p>Pergunte no WhatsApp.</p></details>
+<details><summary>Que horas vocês abrem?</summary><p>De segunda a sábado, das 10h às 22h. Domingo, das 11h às 22h.</p></details>
+<details><summary>Dá para ir aí?</summary><p>Dá. Fica na Av. Ferreira Viana, 1526, no Shopping, em Pelotas.</p></details></section>
+<section class="hor rip"><h2 class="disp">Horário e endereço</h2>
+<ul><li><span>Segunda a sábado</span><b>10h às 22h</b></li><li><span>Domingo</span><b>11h às 22h</b></li></ul>
+<p class="end">Av. Ferreira Viana, 1526<br>Shopping, Pelotas, RS<br>(53) 98106-4059</p>
+<a data-btn class="bt" href="https://wa.me/5553981064059?text=Oi%2C%20Black%20Lab%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Chamar no WhatsApp</a></section>
+<footer>Black Lab Coffee, Pelotas, RS</footer>
+<a data-btn class="bt fixo" id="fixo" href="https://wa.me/5553981064059?text=Oi%2C%20Black%20Lab%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir no WhatsApp</a>
+<script>addEventListener('scroll',()=>document.getElementById('fixo').classList.toggle('on',scrollY>700),{passive:true})</script>
+<script src="kit.js" defer></script>
+<!-- contador-nx --><script>(function(){if(window.__nx)return;window.__nx=1;try{if(/[?&]eu=1/.test(location.search))localStorage.nxEu=1;if(localStorage.nxEu||navigator.webdriver)return}catch(_){}
+var U='https://script.google.com/macros/s/AKfycbyFytInwyWP-kM-YPjTfCUeLyS7k-RDUWj7mnm_q9KVO40GN4NDI3y2jcAiJPwiyg-n/exec',s=location.pathname.split('/')[1]||location.hostname,t0=Date.now(),mx=0,id=Math.random().toString(36).slice(2,10),a=/Mobi|Android|iPhone/i.test(navigator.userAgent)?'celular':'pc',fim=0;
+function rol(){var h=document.documentElement;mx=Math.max(mx,Math.min(100,Math.round((scrollY+innerHeight)/Math.max(1,h.scrollHeight)*100)))}
+function env(e){var q='?s='+encodeURIComponent(s)+'&e='+e+'&t='+Math.round((Date.now()-t0)/1000)+'&r='+mx+'&id='+id+'&a='+a;try{if(!navigator.sendBeacon(U+q))throw 0}catch(_){try{fetch(U+q,{method:'POST',mode:'no-cors',keepalive:true})}catch(_){}}}
+addEventListener('scroll',rol,{passive:true});rol();env('abriu');
+function sai(){if(fim)return;fim=1;rol();env('saiu')}
+document.addEventListener('visibilitychange',function(){if(document.visibilityState==='hidden')sai();else fim=0});addEventListener('pagehide',sai)})();</script>
+</body></html>
